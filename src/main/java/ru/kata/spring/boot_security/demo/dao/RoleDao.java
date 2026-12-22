@@ -6,7 +6,7 @@ import java.util.List;
 
 public interface RoleDao {
 
-    public List<Role> findAll();
+    List<Role> findAll();
 
     List<Role> findByIds(List<Long> ids);
 }

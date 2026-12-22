@@ -15,12 +15,11 @@ import java.security.Principal;
 public class UserController {
 
     private final UserService userService;
-    private final RoleService roleService;
 
 
-    public UserController(UserService userService, RoleService roleService) {
+
+    public UserController(UserService userService) {
         this.userService = userService;
-        this.roleService = roleService;
     }
 
     @GetMapping("/user")
