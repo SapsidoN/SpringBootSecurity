@@ -19,7 +19,7 @@
 <h3>Роли:</h3>
 
 <ul>
-    <li th:each="role : ${user.listRole}"
+    <li th:each="role : ${user.roleSet}"
         th:text="${role.name}">
     </li>
 </ul>

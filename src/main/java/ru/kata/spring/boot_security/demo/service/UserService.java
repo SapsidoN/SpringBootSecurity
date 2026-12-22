@@ -12,7 +12,7 @@ public interface UserService {
 
     Optional<User> findByEmail(String email);
 
-    void createUser(User user);
+    void createUser(User user, List<Long> rolesId);
 
     User getUser(Long id);
 

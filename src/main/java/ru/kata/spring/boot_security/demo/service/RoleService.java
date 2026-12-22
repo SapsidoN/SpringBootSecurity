@@ -5,8 +5,10 @@ import ru.kata.spring.boot_security.demo.entity.Role;
 
 import java.util.List;
 
-@Service
+
 public interface RoleService {
 
-    public List<Role> findAll();
+     List<Role> findAll();
+
+     List<Role> findByIds(List<Long> ids);
 }

@@ -14,6 +14,7 @@ public class RoleServiceImpl implements RoleService {
 
     public RoleServiceImpl(RoleDao roleDao) {
         this.roleDao = roleDao;
+
     }
 
 
@@ -21,5 +22,11 @@ public class RoleServiceImpl implements RoleService {
     @Transactional(readOnly = true)
     public List<Role> findAll() {
         return roleDao.findAll();
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<Role> findByIds(List<Long> ids) {
+        return roleDao.findByIds(ids);
     }
 }
